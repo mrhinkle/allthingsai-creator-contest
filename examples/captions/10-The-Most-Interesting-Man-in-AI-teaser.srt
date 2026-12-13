@@ -1,0 +1,11 @@
+1
+00:00:00,452 --> 00:00:02,792
+He puts the G in GPU.
+
+2
+00:00:04,062 --> 00:00:06,152
+He’s Mark Hinkle.
+
+3
+00:00:06,152 --> 00:00:08,732
+The most interesting man in AI.

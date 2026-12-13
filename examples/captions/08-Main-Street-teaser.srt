@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:01,390
+The most important commodity
+
+2
+00:00:01,390 --> 00:00:03,720
+in the world is intelligence.
+
+3
+00:00:03,720 --> 00:00:05,560
+Artificial intelligence.
+
+4
+00:00:05,560 --> 00:00:06,370
+That’s why we’re adding
+
+5
+00:00:06,370 --> 00:00:08,100
+an invite-only executive summit
+
+6
+00:00:08,100 --> 00:00:09,910
+to this year’s All Things AI.
+
+7
+00:00:09,910 --> 00:00:11,360
+April 21st.
+
+8
+00:00:11,360 --> 00:00:12,740
+Aaron, AI shouldn’t just be
+
+9
+00:00:12,740 --> 00:00:13,770
+for Wall Street.
+
+10
+00:00:13,770 --> 00:00:15,292
+It should be for Main Street.
