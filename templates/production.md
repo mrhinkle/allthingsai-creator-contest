@@ -5,7 +5,9 @@
 **What should they remember after one viewing**
 **What can they see before they turn on sound**
 
-## A 15-second starting point
+## A 15-second private practice edit
+
+The linked card and sound demonstrate timing only. Replace them with your own cleared material for an entry.
 
 | Time | Picture | Sound and on-screen text |
 | --- | --- | --- |

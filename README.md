@@ -8,10 +8,12 @@
 
 ![All Things AI movie poster series including The Algorithm, Main Street, Live AI Society and All Things AI Club](examples/posters.jpg)
 
+> **Practice only.** The supplied logos, cards, cues, artwork, photographs and recordings are references. Use original or separately cleared assets for a contest entry or public post.
+
 ## Start here
 
 1. Choose a category and check the [draft rules](RULES.md).
-2. Download the kit above for the logos, three editable end cards, music cues, templates and skills. On GitHub, choose **Download raw file** on the ZIP page. The kit leaves out the heavy campaign footage.
+2. Download the private practice kit to study the logos, end cards and music cues. The templates and three AI assistant skills walk you through a film, promo or meme. On GitHub, choose **Download raw file** on the ZIP page. The kit leaves out the heavy campaign footage.
 3. Use the [event and brand guide](assets/README.md), [production worksheet](templates/production.md) or [retro meme template](templates/retro-meme.md). Then prepare the [entry sheet](templates/entry.md).
 
 Make someone laugh, teach them something or give them a reason to come to Raleigh. Start with a moment that actually happened to you while working with AI. Then take it one step too far.

@@ -2,6 +2,8 @@
 
 ![All Things AI, Raleigh, NC, April 18–20, 2027. Visit events.allthingsai.org.](cards/wide.png)
 
+> **Private review and practice only.** The examples below show how the campaign was built. They do not grant permission to use these files in an entry, distribution or public post. Supply original or separately cleared artwork and sound for those uses.
+
 ## Put the right details on screen
 
 | Item | Copy |
@@ -18,7 +20,7 @@ Conference details checked December 13, 2026. Recheck before publishing. The con
 
 ## Pick an end card
 
-| Placement | Ready to drop into an editor | Editable layout |
+| Placement | Practice PNG | Editable layout |
 | --- | --- | --- |
 | Reels and TikTok | [1080 × 1920 PNG](cards/phone.png) | [Phone SVG](cards/phone.svg) |
 | Feed and carousel | [1440 × 1440 PNG](cards/square.png) | [Square SVG](cards/square.svg) |
@@ -36,7 +38,7 @@ Keep the artwork proportional. Leave clear space around the rocket and use the s
 
 ## Sound
 
-The [sound folder](sounds/) contains ten original instrumental cues, each in a two-second and three-second version, as stereo 48 kHz WAV files. Match the file prefix to the film number. Use a single cue for a title or closing card. Try [03 for a digital pulse](sounds/03-The-Algorithm-3s.wav), [06 for a warmer ending](sounds/06-Live-AI-Society-3s.wav) or [09 for a quick lift](sounds/09-Back-to-AI-2s.wav). Listen on a phone at low volume. Leave enough space for the last word.
+The [sound folder](sounds/) contains ten original instrumental cues, each in a two-second and three-second version, as stereo 48 kHz WAV files. Match the file prefix to the film number. For a private timing test, audition a single cue over a title or closing card. Try [03 for a digital pulse](sounds/03-The-Algorithm-3s.wav), [06 for a warmer ending](sounds/06-Live-AI-Society-3s.wav) or [09 for a quick lift](sounds/09-Back-to-AI-2s.wav). Listen on a phone at low volume. Leave enough space for the last word.
 
 ## Who are you inviting?
 
