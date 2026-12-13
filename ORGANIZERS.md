@@ -8,5 +8,5 @@ The contest brief and rubric are proposals. The conference dates do not set the 
 - [ ] Approve the official rules and the permissions needed to judge, screen or repost entries. Decide how contact details, releases and media will be collected and deleted.
 - [ ] Select a private intake channel and contact for questions. Test one entry in each format from submission to playback.
 - [ ] Recruit judges, record conflicts and rehearse the scorecard with a sample entry.
-- [ ] Confirm sharing rights for the campaign examples before making the repo public. Decide which files participants may reuse.
+- [ ] Confirm sharing rights for the logos, audio cues, event photos, storyboards, posters, likenesses and soundtracks before distributing the kit or opening repository access. Document permitted uses and required credits for entrants. A Git history can still contain assets deleted in a later commit, so build any public edition from cleared files.
 - [ ] Update the README, rules and entry sheet together. Open entries only after the approved information and working intake link are in place.

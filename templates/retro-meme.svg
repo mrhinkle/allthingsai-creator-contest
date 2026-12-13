@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<title>Run it locally</title>
+<desc>A player asks a console to run an AI model locally. The console requests cartridge 1 of 84,391.</desc>
+<defs>
+ <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="2" fill="#01040b" opacity=".23"/></pattern>
+</defs>
+<rect width="1080" height="1080" fill="#050811"/>
+<g fill="none" stroke="#307fe2" stroke-width="6"><path d="M40 94V40H94M986 40H1040V94M40 986V1040H94M986 1040H1040V986"/></g>
+<g font-family="Courier New,monospace" font-weight="bold" text-anchor="middle">
+ <g id="setup"><text x="540" y="145" fill="#71bbff" font-size="46" letter-spacing="8">PLAYER ONE</text>
+ <text x="540" y="254" font-size="67" fill="#fff5d9">RUN THIS AI MODEL</text>
+ <text x="540" y="336" font-size="67" fill="#fff5d9">LOCALLY.</text></g>
+ <g id="cartridge" transform="translate(425 402)">
+  <path fill="#ef8b39" d="M0 15H15V0H215V15H230V150H205V174H25V150H0Z"/>
+  <path fill="#091224" d="M16 20H214V112H16ZM39 136H191V174H39Z"/>
+  <path stroke="#ffe0a0" stroke-width="10" d="M55 150V174M75 150V174M95 150V174M115 150V174M135 150V174M155 150V174M175 150V174"/>
+  <text x="115" y="86" font-size="64" fill="#ffcb72">AI</text>
+ </g>
+ <g id="payoff"><text x="540" y="698" font-size="46" fill="#71bbff" letter-spacing="8">CONSOLE</text>
+ <text x="540" y="800" font-size="69" fill="#fff5d9">INSERT CARTRIDGE</text>
+ <text x="540" y="934" font-size="124" letter-spacing="-5" fill="#ff9c4f">1 OF 84,391</text></g>
+</g>
+<rect width="1080" height="1080" fill="url(#lines)"/>
+</svg>

@@ -4,6 +4,16 @@
 
 > **Draft for organizer review. Entries are not yet open.** The dates above are the conference dates. The contest window, submission channel and any awards are still to be confirmed.
 
+[**Download the lightweight creator kit**](creator-kit.zip) · [**Watch the 10 promos**](examples/Teaser-Reel.mp4) · [**Browse all formats**](examples/README.md)
+
+![All Things AI movie poster series including The Algorithm, Main Street, Live AI Society and All Things AI Club](examples/posters.jpg)
+
+## Start here
+
+1. Choose a category and check the [draft rules](RULES.md).
+2. Download the kit above for the logos, three editable end cards, music cues, templates and skills. On GitHub, choose **Download raw file** on the ZIP page. The kit leaves out the heavy campaign footage.
+3. Use the [event and brand guide](assets/README.md), [production worksheet](templates/production.md) or [retro meme template](templates/retro-meme.md). Then prepare the [entry sheet](templates/entry.md).
+
 Make someone laugh, teach them something or give them a reason to come to Raleigh. Start with a moment that actually happened to you while working with AI. Then take it one step too far.
 
 [Read the proposed rules](RULES.md) · [Prepare an entry](templates/entry.md) · [See the scorecard](templates/scorecard.md)
@@ -22,14 +32,9 @@ The Atari reference is a creative theme only. All Things AI would judge this cat
 
 The speaker offers a choice between returning to an inbox and coming to Raleigh. The camera holds both hands in view for the choice, then moves closer for the payoff. The poster comes last so the first spoken line gets the first frame. Try watching with sound off to see how much of the choice comes through.
 
-<details>
-<summary>See the ten posters from the All Things AI promo series</summary>
+[Compare the 30 cuts](examples/README.md) · [See the conference photos](examples/photos/README.md) · [Watch the poster openings](examples/Openings-Preview.mp4)
 
-![Ten illustrated posters including Bytes, The Algorithm, All Things AI Club and Main Street](examples/posters.jpg)
-
-The campaign includes a separate Executive Summit promotion. Use April 18–20 for the main conference.
-
-</details>
+Each film has a short teaser, a full portrait cut, a widescreen viewing copy, three poster sizes and matching dialogue files. Start with **Bytes** for visual timing, **Live AI Society** for ensemble staging or **The Most Interesting Man in AI** for deadpan narration. The **Main Street** example is a separate Executive Summit promotion.
 
 The campaign files are production references, not contest entries or a library of cleared assets. Build your own characters, footage, art and soundtrack.
 
