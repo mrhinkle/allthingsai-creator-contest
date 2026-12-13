@@ -15,10 +15,11 @@ Check the current contest brief and event details. The draft promo category call
 
 ## Local shortcut
 
-If the source is already portrait, edited and captioned, the bundled helper trims a continuous section and adds a three-second poster with a short fade. It requires Python 3, FFmpeg and FFprobe. Run from this skill’s directory using paths to the creator’s files.
+If the source is already portrait, edited and captioned, the bundled helper trims a continuous section and adds a three-second poster with a short fade. It requires Python 3, FFmpeg and FFprobe. Run from the project root using the path to the installed script. This example assumes a repository checkout.
 
 ```sh
-python3 scripts/teaser.py cut.mp4 poster.png promo.mp4 --start 2 --seconds 12
+mkdir -p renders
+python3 skills/atai-promo/scripts/teaser.py cut.mp4 poster.png renders/promo.mp4 --start 2 --seconds 12
 ```
 
 The helper needs a 9:16 source with audio and a 9:16 poster. It leaves the closing card silent. Use an editor for reframing, captioning or scoring. Check the final words and poster in the rendered file.

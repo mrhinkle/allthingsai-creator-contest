@@ -1,6 +1,6 @@
 # Proposed contest rules
 
-**Draft • entries closed.** No deadline, prizes or submission channel have been announced here. The [organizer checklist](ORGANIZERS.md) tracks the remaining launch decisions.
+**Draft • entries not yet open.** No deadline, prizes or submission channel have been announced here. The [organizer checklist](ORGANIZERS.md) tracks the remaining launch decisions.
 
 ## The challenge
 

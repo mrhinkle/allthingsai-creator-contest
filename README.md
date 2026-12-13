@@ -2,7 +2,7 @@
 
 **Raleigh, North Carolina · April 18–20, 2027**
 
-> **Draft for organizer review. Entries are closed.** The dates above are the conference dates. The contest window, submission channel and any awards are still to be confirmed.
+> **Draft for organizer review. Entries are not yet open.** The dates above are the conference dates. The contest window, submission channel and any awards are still to be confirmed.
 
 Make someone laugh, teach them something or give them a reason to come to Raleigh. Start with a moment that actually happened to you while working with AI. Then take it one step too far.
 
@@ -13,6 +13,8 @@ Make someone laugh, teach them something or give them a reason to come to Raleig
 | Best Short Film | A 30–75 second story | A prompt engineer gets locked out of a smart office. The person who saves the day has a key. |
 | Best Social Promo | A 10–20 second vertical invitation to All Things AI | Show the difference between the 47th browser tab and one conversation in a Raleigh hallway. |
 | Best Meme for Atari | One image or a silent GIF up to six seconds | Give a modern AI problem the constraints of an early home console. How much can you say with one button? |
+
+The Atari reference is a creative theme only. All Things AI would judge this category independently. Use original graphics and leave out game logos, sprites and box art.
 
 ## Watch a working example
 
