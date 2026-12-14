@@ -1,0 +1,4 @@
+interface:
+  display_name: "All Things AI • Vertical Promo"
+  short_description: "Cut a vertical teaser with captions and a matching cover"
+  default_prompt: "Use $atai-promo to make a 15-second All Things AI promo from my footage for Reels and TikTok."

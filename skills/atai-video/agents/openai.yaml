@@ -1,0 +1,4 @@
+interface:
+  display_name: "All Things AI • Short Film"
+  short_description: "Plan, shoot and edit a short film for All Things AI"
+  default_prompt: "Use $atai-video to turn my idea into a timed All Things AI film with a shot list and an edit plan."

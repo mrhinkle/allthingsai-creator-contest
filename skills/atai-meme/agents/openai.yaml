@@ -1,0 +1,4 @@
+interface:
+  display_name: "All Things AI • Meme"
+  short_description: "Create an original AI joke with accessible alt text"
+  default_prompt: "Use $atai-meme to make an original All Things AI meme about what happens when the demo goes live."

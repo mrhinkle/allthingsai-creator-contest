@@ -1,0 +1,15 @@
+1
+00:00:08,020 --> 00:00:10,030
+We sold out Durham twice!
+
+2
+00:00:10,030 --> 00:00:11,560
+We’re over capacity!
+
+3
+00:00:12,310 --> 00:00:13,420
+Looks like we’re gonna need
+
+4
+00:00:13,420 --> 00:00:15,170
+a bigger conference center.

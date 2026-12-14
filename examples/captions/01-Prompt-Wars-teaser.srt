@@ -1,0 +1,15 @@
+1
+00:00:00,290 --> 00:00:02,130
+Artificial intelligence is
+
+2
+00:00:02,130 --> 00:00:03,840
+the biggest leap forward
+
+3
+00:00:03,840 --> 00:00:06,420
+in technology in our lifetime.
+
+4
+00:00:06,420 --> 00:00:08,490
+Or any lifetime.

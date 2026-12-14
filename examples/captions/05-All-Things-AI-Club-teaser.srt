@@ -1,0 +1,15 @@
+1
+00:00:00,007 --> 00:00:03,197
+The first rule of All Things AI is
+
+2
+00:00:03,197 --> 00:00:06,397
+everyone talks about All Things AI.
+
+3
+00:00:06,397 --> 00:00:09,217
+The second rule of All Things AI is
+
+4
+00:00:09,217 --> 00:00:12,000
+everyone talks about All Things AI.

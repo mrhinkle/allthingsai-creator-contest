@@ -1,0 +1,96 @@
+1
+00:00:02,150 --> 00:00:05,580
+400 new AI tools a day.
+
+2
+00:00:05,580 --> 00:00:07,830
+I read about every one of them.
+
+3
+00:00:07,830 --> 00:00:10,370
+Most of them will be gone in months.
+
+4
+00:00:10,370 --> 00:00:12,170
+I wasn’t learning.
+
+5
+00:00:12,170 --> 00:00:14,030
+I was drowning.
+
+6
+00:00:14,030 --> 00:00:15,650
+Then I met a guy who told me
+
+7
+00:00:15,650 --> 00:00:17,940
+reading wasn’t the problem.
+
+8
+00:00:17,940 --> 00:00:20,560
+Nobody was talking about it.
+
+9
+00:00:20,560 --> 00:00:22,550
+He handed me a card.
+
+10
+00:00:22,550 --> 00:00:24,220
+Raleigh.
+
+11
+00:00:24,220 --> 00:00:25,490
+April.
+
+12
+00:00:25,490 --> 00:00:26,840
+So I went.
+
+13
+00:00:26,840 --> 00:00:30,030
+The first rule of All Things AI is
+
+14
+00:00:30,030 --> 00:00:33,230
+everyone talks about All Things AI.
+
+15
+00:00:33,230 --> 00:00:36,050
+The second rule of All Things AI is
+
+16
+00:00:36,050 --> 00:00:38,910
+everyone talks about All Things AI.
+
+17
+00:00:38,910 --> 00:00:40,520
+And the final rule…
+
+18
+00:00:40,520 --> 00:00:43,250
+If it’s your first
+time at All Things AI,
+
+19
+00:00:43,250 --> 00:00:45,780
+you learn to build something useful.
+
+20
+00:00:45,780 --> 00:00:48,460
+I stopped reading about AI.
+
+21
+00:00:48,460 --> 00:00:50,340
+I started using it.
+
+22
+00:00:50,340 --> 00:00:53,700
+Last year, over 3,000 of us!
+
+23
+00:00:53,700 --> 00:00:56,440
+This April, 5,000.
+
+24
+00:00:56,440 --> 00:00:58,200
+Welcome to All Things AI.
