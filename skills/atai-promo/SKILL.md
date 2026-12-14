@@ -15,7 +15,7 @@ Check the current contest brief and event details. The draft promo category call
 
 ## Local shortcut
 
-If the source is already portrait, edited and captioned, the bundled helper trims a continuous section and adds a three-second poster with a short fade. It requires Python 3, FFmpeg and FFprobe. Run from the project root using the path to the installed script. This example assumes a repository checkout.
+If the source is already portrait, edited and captioned, the bundled helper trims a continuous section and adds a three-second poster that stays visible through the final frame. It requires Python 3, FFmpeg and FFprobe. Run from the project root using the path to the installed script. This example assumes a repository checkout.
 
 ```sh
 mkdir -p renders

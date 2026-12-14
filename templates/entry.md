@@ -3,7 +3,7 @@
 **Draft worksheet.** Prepare privately and keep the final asset available through judging. Wait for the official intake channel.
 
 - Entry title
-- Category — Best Short Film / Best Social Promo / Best Meme for Atari
+- Category — Best Short Film / Best Social Promo / Best Retro Console Meme
 - Creator or team display name and contributor roles
 - One-sentence pitch
 - Viewable file link

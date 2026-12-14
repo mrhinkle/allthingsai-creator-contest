@@ -14,7 +14,7 @@ Use AI in at least one creative step. Tell the judges where it helped and what y
 | --- | --- | --- |
 | Best Short Film | 30–75 seconds, MP4, 1920 × 1080 or 1080 × 1920 | A character makes a choice and something changes. Connect the story to the All Things AI community. |
 | Best Social Promo | 10–20 seconds, MP4, 1080 × 1920 | A clear invitation to All Things AI in Raleigh, April 18–20, 2027. Include events.allthingsai.org and make the ending readable. |
-| Best Meme for Atari | One PNG, JPEG or silent looping GIF up to six seconds, at least 1080 pixels on the long edge | A visual joke about AI that makes sense through an Atari-era gaming reference. Include alt text. |
+| Best Retro Console Meme | One PNG, JPEG or silent looping GIF up to six seconds, at least 1080 pixels on the long edge | A visual joke about AI that makes sense through an Atari-era gaming reference. Include alt text. |
 
 Runtime includes opening and closing cards. Use H.264 for video, AAC for any audio and readable on-screen captions for dialogue and important sounds. A cover image is optional. For the meme, use original retro artwork. No Atari affiliation or sponsorship is implied.
 

@@ -2,7 +2,7 @@
 
 ![All Things AI, Raleigh, NC, April 18–20, 2027. Visit events.allthingsai.org.](cards/wide.png)
 
-> **Private review and practice only.** The examples below show how the campaign was built. They do not grant permission to use these files in an entry, distribution or public post. Supply original or separately cleared artwork and sound for those uses.
+> **Reference and practice materials.** The examples below show how the campaign was built. They do not grant permission to use these files in an entry, distribution or public post. Supply original or separately cleared artwork and sound for those uses.
 
 ## Put the right details on screen
 

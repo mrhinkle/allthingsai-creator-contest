@@ -2,9 +2,9 @@
 
 **Raleigh, North Carolina · April 18–20, 2027**
 
-> **Draft for organizer review. Entries are not yet open.** The dates above are the conference dates. The contest window, submission channel and any awards are still to be confirmed.
+> **Start creating now.** Pick a category below and make your first cut. Submissions haven’t opened yet. Keep your file and entry sheet private until we announce how to submit. The dates above are for the conference. The rules are provisional.
 
-[**Download the lightweight creator kit**](creator-kit.zip) · [**Watch the 10 promos**](examples/Teaser-Reel.mp4) · [**Browse all formats**](examples/README.md)
+[**Download the creator kit (13 MB)**](https://raw.githubusercontent.com/mrhinkle/allthingsai-creator-contest/main/creator-kit.zip) · [**Watch the 10 promos**](examples/Teaser-Reel.mp4) · [**Browse all formats**](examples/README.md)
 
 ![All Things AI movie poster series including The Algorithm, Main Street, Live AI Society and All Things AI Club](examples/posters.jpg)
 
@@ -13,7 +13,7 @@
 ## Start here
 
 1. Choose a category and check the [draft rules](RULES.md).
-2. Download the private practice kit to study the logos, end cards and music cues. The templates and three AI assistant skills walk you through a film, promo or meme. On GitHub, choose **Download raw file** on the ZIP page. The kit leaves out the heavy campaign footage.
+2. Download the starter kit to study the logos, end cards and music cues. The templates and three AI assistant skills walk you through a film, promo or meme. The [ZIP file](creator-kit.zip) leaves out the campaign footage so you can skip the full repository download.
 3. Use the [event and brand guide](assets/README.md), [production worksheet](templates/production.md) or [retro meme template](templates/retro-meme.md). Then prepare the [entry sheet](templates/entry.md).
 
 Make someone laugh, teach them something or give them a reason to come to Raleigh. Start with a moment that actually happened to you while working with AI. Then take it one step too far.
@@ -24,9 +24,9 @@ Make someone laugh, teach them something or give them a reason to come to Raleig
 | --- | --- | --- |
 | Best Short Film | A 30–75 second story | A prompt engineer gets locked out of a smart office. The person who saves the day has a key. |
 | Best Social Promo | A 10–20 second vertical invitation to All Things AI | Show the difference between the 47th browser tab and one conversation in a Raleigh hallway. |
-| Best Meme for Atari | One image or a silent GIF up to six seconds | Give a modern AI problem the constraints of an early home console. How much can you say with one button? |
+| Best Retro Console Meme | One image or a silent GIF up to six seconds | Give a modern AI problem the constraints of an early home console. How much can you say with one button? |
 
-The Atari reference is a creative theme only. All Things AI would judge this category independently. Use original graphics and leave out game logos, sprites and box art.
+The retro meme category takes inspiration from Atari-era games. All Things AI runs the contest independently. Use original graphics and leave out game logos, sprites and box art.
 
 ## Watch a working example
 
