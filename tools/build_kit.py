@@ -15,7 +15,7 @@ def inputs():
          "RULES.md", "ORGANIZERS.md"], cwd=ROOT
     ).decode().strip("\0").split("\0")
     return {"All-Things-AI/" + name: ROOT / name for name in files} | {
-        "All-Things-AI/README.md": ROOT / "tools/kit-intro.md"
+        "All-Things-AI/README.md": ROOT / "tools/kit-intro.md.in"
     }
 
 

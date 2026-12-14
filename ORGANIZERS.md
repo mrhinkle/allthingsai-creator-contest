@@ -13,7 +13,7 @@ The contest brief and rubric are proposals. The conference dates do not set the 
 
 ## Maintain the download
 
-Stage new files under `assets/`, `templates/` or `skills/` before building. The ZIP includes tracked files from those folders plus the rules, this checklist and the [kit introduction](tools/kit-intro.md). Review the file list before committing.
+From the full Git checkout, stage new files under `assets/`, `templates/` or `skills/` before building. The ZIP includes tracked files from those folders plus the rules, this checklist and the kit introduction from `tools/kit-intro.md.in`. Review the file list before committing.
 
 ```sh
 python3 tools/build_kit.py
